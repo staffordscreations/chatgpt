@@ -1,0 +1,22 @@
+[
+  {
+    "incident_id": "NYC-2024-0001",
+    "incident_date": "2024-01-12T14:23:00",
+    "offense": "Burglary",
+    "city": "New York",
+    "state": "NY",
+    "summary": "Residential burglary reported in Manhattan.",
+    "latitude": 40.7128,
+    "longitude": -74.0060
+  },
+  {
+    "incident_id": "CHI-2024-0008",
+    "incident_date": "2024-02-03T22:10:00",
+    "offense": "Assault",
+    "city": "Chicago",
+    "state": "IL",
+    "summary": "Aggravated assault near downtown.",
+    "latitude": 41.8781,
+    "longitude": -87.6298
+  }
+]
